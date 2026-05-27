@@ -1,18 +1,18 @@
 use config::Config;
 use serde;
-#[derive(serde::Deserialize, Debug)]
+#[derive(serde::Deserialize, serde::Serialize)]
 struct Light {
     name: String,
     id: String,
     gradient_points: u32,
 }
 
-#[derive(serde::Deserialize, Debug)]
+#[derive(serde::Deserialize, serde::Serialize)]
 struct LightsConfig {
     outdoor: Vec<Light>,
 }
 
-#[derive(serde::Deserialize, Debug)]
+#[derive(serde::Deserialize, serde::Serialize)]
 pub struct AppConfig {
     hue_username: String,
     hue_token: String,
