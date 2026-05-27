@@ -1,3 +1,4 @@
+mod config;
 fn main() {
-    println!("Hello, world!");
+    let _config = config::app_config::load_config();
 }
